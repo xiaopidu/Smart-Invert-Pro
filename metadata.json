@@ -1,0 +1,7 @@
+{
+  "name": "Smart Invert Pro",
+  "description": "A professional tool to invert dark mode images to light mode while preserving syntax highlighting and colors. Includes AI-powered analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
